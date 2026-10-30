@@ -5,6 +5,8 @@
 Un conteneur, c'est tout ce qu'on fouille sur la carte et qui n'est pas un cadavre : un coffre, un tonneau, une bibliothèque, une
 cachette sous une dalle, un tas d'objets tombés au sol.
 
+![Un coffre posé et sa fenêtre de fouille](images/fr/conteneur-fenetre.webp)
+
 ## Comment ça marche
 
 - Un conteneur est une **région** de la scène qui porte le comportement **« DAS · Conteneur »**. La région, c'est l'endroit où
@@ -35,6 +37,8 @@ Votre carte a déjà un coffre dessiné, ou vous avez posé une tuile de coffre 
 
 La tuile et la région restent liées : supprimer l'une supprime l'autre.
 
+![Le bouton du HUD de tuile et la fenêtre « Tuile → zone DAS »](images/fr/tuile-vers-zone.webp)
+
 ### 3. Convertir un token Groupe
 
 Vous avez déjà un acteur **Groupe** rempli (le butin d'un repaire, un sac de campement), posé en token sur la carte ? Clic droit sur
@@ -52,6 +56,8 @@ Outil Régions → dessinez une région → onglet Comportements → ajoutez **�
 ## Les réglages d'un conteneur
 
 La fenêtre de réglages est rangée en sections.
+
+![La fenêtre de réglages d'un conteneur, en sections](images/fr/conteneur-reglages.webp)
 
 ### Contenu
 
@@ -114,6 +120,8 @@ piégé](Pieges#3-un-coffre-piégé).
   joueur lance lui-même son test ; le résultat arrive après les dés 3D, avec une carte dans le chat, un texte au-dessus du token et le
   son de la serrure, pour toute la table.
 - **Portée** : 5 ft par défaut (réglage « Portée de fouille »), de bord à bord. Le MJ n'a pas de limite de portée.
+
+![Un coffre verrouillé : ouvrir avec la clé ou crocheter](images/fr/conteneur-serrure.webp)
 
 ## Les tas au sol
 

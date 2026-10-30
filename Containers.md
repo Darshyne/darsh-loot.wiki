@@ -5,6 +5,8 @@
 A container is anything on the map you can search that is not a corpse: a chest, a barrel, a bookshelf, a hiding place under a
 flagstone, a pile of items dropped on the ground.
 
+![A placed chest and its search window](images/en/conteneur-fenetre.webp)
+
 ## How it works
 
 - A container is a **region** of the scene carrying the **"DAS · Container"** behavior. The region is where you click; what players see
@@ -35,6 +37,8 @@ Your map already shows a chest, or you placed a chest tile?
 
 The tile and the region stay linked: deleting one deletes the other.
 
+![The tile HUD button and the "Tile → DAS zone" window](images/en/tuile-vers-zone.webp)
+
 ### 3. Convert a Group token
 
 You already have a filled **Group** actor (a lair's loot, a camping bag) placed as a token on the map? Right-click the token (GM) →
@@ -52,6 +56,8 @@ a wall), often combined with the **Hiding place** section.
 ## A container's settings
 
 The settings window is split into sections.
+
+![A container's settings window, in sections](images/en/conteneur-reglages.webp)
 
 ### Contents
 
@@ -110,6 +116,8 @@ chest](Traps#3-a-trapped-chest).
   player rolls their own check; the result comes after the 3D dice, with a chat card, a text over the token and the lock's sound, for the
   whole table.
 - **Reach**: 5 ft by default ("Search reach" setting), edge to edge. The GM has no reach limit.
+
+![A locked chest: open with the key or pick the lock](images/en/conteneur-serrure.webp)
 
 ## Piles on the ground
 
